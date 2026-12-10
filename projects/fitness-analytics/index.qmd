@@ -22,7 +22,7 @@ TODO: one or two sentences.
 
 ## Data
 
-Activity, sleep and recovery data from COROS and Strava, strength training from Hevy and nutrition from MacroFactor, pulled into a SQLite database by a Python pipeline that GitHub Actions runs on a schedule.
+Activity, sleep and recovery data come from COROS and Strava, strength training from Hevy, and nutrition from MacroFactor. A Python pipeline loads them into SQLite, and GitHub Actions runs it on a schedule.
 
 ## Method
 

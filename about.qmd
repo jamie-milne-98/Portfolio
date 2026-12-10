@@ -8,8 +8,6 @@ toc: false
 
 I'm a First-Class Mathematics graduate with over four years of commercial and research experience in data science, in financial services and pharmaceuticals. I'm looking for data science and quantitative analyst roles.
 
-Each project on this site has its own GitHub repository and a short write-up covering the method, the results and their limits.
-
 ## Experience
 
 **Data Consultant**, Digital Futures, deployed at UBS · *Jun 2025 – present*\

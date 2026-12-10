@@ -10,6 +10,6 @@ listing:
   fields: [image, title, description]
 ---
 
-I build data projects end to end: get the data, test an idea properly, and write up what I found, including what didn't work.
+I build data projects end to end: get the data, test an idea, and write up what I found, including what didn't work.
 
-Each project below states the question, gives the headline result and one chart, and links to the code and a short write-up. [All projects →](projects.qmd)
+[All projects](projects.qmd)
