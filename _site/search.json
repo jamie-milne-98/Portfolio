@@ -18,6 +18,41 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I’m looking for data science and quantitative analyst roles.\nThis site collects my projects. Each one has its own GitHub repository with the code and data pipeline, plus a short write-up here covering the method, the results and their limits."
+    "text": "GitHub\nI’m a First-Class Mathematics graduate with over four years of commercial and research experience in data science, in financial services and pharmaceuticals. I’m looking for data science and quantitative analyst roles.\nEach project on this site has its own GitHub repository and a short write-up covering the method, the results and their limits."
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "About",
+    "section": "Experience",
+    "text": "Experience\nData Consultant, Digital Futures, deployed at UBS · Jun 2025 – present\nBuilt a Python knowledge graph with graph retrieval in PostgreSQL (Apache AGE) across 200+ enterprise datasets. Validated clusters of 1024-dimensional embeddings with dimensionality reduction and hypothesis testing. Built Power BI executive dashboards tracking a 20%+ reduction in the global server estate.\nPhD Researcher, Data Science, University of York with AstraZeneca · Sep 2020 – Nov 2024\nBuilt convolutional neural networks and unsupervised models in TensorFlow to classify protein crystallisation images. Deployed an R tool that the crystallography team uses to classify over 1 million images a year.\nFootball Analyst, Opta Perform · Aug 2019 – Mar 2020\nLogged and verified live football data feeds for media and betting clients.\nAlso an A-Level Mathematics tutor (2021–22, 2025)."
+  },
+  {
+    "objectID": "about.html#publication",
+    "href": "about.html#publication",
+    "title": "About",
+    "section": "Publication",
+    "text": "Publication\nMilne, J. et al. (2023). Not getting in too deep: A practical deep learning approach to routine crystallisation image classification. PLOS ONE 18(3): e0282562."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\nBSc Mathematics, First Class, University of York · 2017 – 2020\nIncluding Statistical Data Science in R, Mathematical Finance, Statistical Pattern Recognition and Cryptography.\nData science training programme, Digital Futures · 2025\nTwelve weeks on Python data pipelines, feature engineering and classical machine learning."
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About",
+    "section": "Skills",
+    "text": "Skills\n\nLanguages: Python (pandas, NumPy, TensorFlow, Keras), R, SQL, LaTeX\nMachine learning: CNNs, clustering, dimensionality reduction (UMAP, PCA, t-SNE), tree ensembles (XGBoost, random forests), feature engineering, hypothesis testing\nData and tools: PostgreSQL, Azure, Microsoft Fabric, Power BI, CI/CD, Git"
+  },
+  {
+    "objectID": "about.html#outside-work",
+    "href": "about.html#outside-work",
+    "title": "About",
+    "section": "Outside work",
+    "text": "Outside work\nChoral singing (Grade 8 with Distinction; performances at the Royal Albert Hall, St Paul’s Cathedral and the World Choir Games), county badminton, and road running."
   }
 ]

@@ -1,23 +1,46 @@
 ---
 title: "About"
 toc: false
-about:
-  template: trestles
-  links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/jamie-milne-98
-    # Add LinkedIn and a CV PDF when ready, e.g.:
-    # - icon: linkedin
-    #   text: LinkedIn
-    #   href: https://www.linkedin.com/in/your-handle
-    # - icon: file-earmark-pdf
-    #   text: CV
-    #   href: cv.pdf
 ---
 
-I'm looking for data science and quantitative analyst roles.
+<!-- Add LinkedIn as a second button; profile URLs look like https://www.linkedin.com/in/<handle> -->
+[GitHub](https://github.com/jamie-milne-98){.btn .btn-outline-primary}
 
-This site collects my projects. Each one has its own GitHub repository with the code and data pipeline, plus a short write-up here covering the method, the results and their limits.
+I'm a First-Class Mathematics graduate with over four years of commercial and research experience in data science, in financial services and pharmaceuticals. I'm looking for data science and quantitative analyst roles.
 
-<!-- Add a few lines on your background: degree, training, what you're interested in. -->
+Each project on this site has its own GitHub repository and a short write-up covering the method, the results and their limits.
+
+## Experience
+
+**Data Consultant**, Digital Futures, deployed at UBS · *Jun 2025 – present*\
+Built a Python knowledge graph with graph retrieval in PostgreSQL (Apache AGE) across 200+ enterprise datasets. Validated clusters of 1024-dimensional embeddings with dimensionality reduction and hypothesis testing. Built Power BI executive dashboards tracking a 20%+ reduction in the global server estate.
+
+**PhD Researcher, Data Science**, University of York with AstraZeneca · *Sep 2020 – Nov 2024*\
+Built convolutional neural networks and unsupervised models in TensorFlow to classify protein crystallisation images. Deployed an R tool that the crystallography team uses to classify over 1 million images a year.
+
+**Football Analyst**, Opta Perform · *Aug 2019 – Mar 2020*\
+Logged and verified live football data feeds for media and betting clients.
+
+Also an A-Level Mathematics tutor (2021–22, 2025).
+
+## Publication
+
+Milne, J. et al. (2023). [Not getting in too deep: A practical deep learning approach to routine crystallisation image classification](https://doi.org/10.1371/journal.pone.0282562). *PLOS ONE* 18(3): e0282562.
+
+## Education
+
+**BSc Mathematics, First Class**, University of York · *2017 – 2020*\
+Including Statistical Data Science in R, Mathematical Finance, Statistical Pattern Recognition and Cryptography.
+
+**Data science training programme**, Digital Futures · *2025*\
+Twelve weeks on Python data pipelines, feature engineering and classical machine learning.
+
+## Skills
+
+- **Languages:** Python (pandas, NumPy, TensorFlow, Keras), R, SQL, LaTeX
+- **Machine learning:** CNNs, clustering, dimensionality reduction (UMAP, PCA, t-SNE), tree ensembles (XGBoost, random forests), feature engineering, hypothesis testing
+- **Data and tools:** PostgreSQL, Azure, Microsoft Fabric, Power BI, CI/CD, Git
+
+## Outside work
+
+Choral singing (Grade 8 with Distinction; performances at the Royal Albert Hall, St Paul's Cathedral and the World Choir Games), county badminton, and road running.

@@ -41,6 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -126,33 +127,77 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-trestles">
-  <div class="about-entity">
+<main class="content" id="quarto-document-content" tabindex="-1">
+
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">About</h1>
 </div>
+
+
+
 <div class="quarto-title-meta">
+
+    
+  
+    
   </div>
+  
+
+
 </header>
-    <div class="about-links">
-  <a href="https://github.com/jamie-milne-98" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-</div>
-  </div>
-  <div class="about-contents"><main class="content" id="quarto-document-content" tabindex="-1">
-<p>I’m looking for data science and quantitative analyst roles.</p>
-<p>This site collects my projects. Each one has its own GitHub repository with the code and data pipeline, plus a short write-up here covering the method, the results and their limits.</p>
-<!-- Add a few lines on your background: degree, training, what you're interested in. -->
 
 
-</main></div>
-</div>
- <!-- /main -->
+<!-- Add LinkedIn as a second button; profile URLs look like https://www.linkedin.com/in/<handle> -->
+<p><a href="https://github.com/jamie-milne-98" class="btn btn-outline-primary">GitHub</a></p>
+<p>I’m a First-Class Mathematics graduate with over four years of commercial and research experience in data science, in financial services and pharmaceuticals. I’m looking for data science and quantitative analyst roles.</p>
+<p>Each project on this site has its own GitHub repository and a short write-up covering the method, the results and their limits.</p>
+<section id="experience" class="level2">
+<h2 class="anchored" data-anchor-id="experience">Experience</h2>
+<p><strong>Data Consultant</strong>, Digital Futures, deployed at UBS · <em>Jun 2025 – present</em><br>
+Built a Python knowledge graph with graph retrieval in PostgreSQL (Apache AGE) across 200+ enterprise datasets. Validated clusters of 1024-dimensional embeddings with dimensionality reduction and hypothesis testing. Built Power BI executive dashboards tracking a 20%+ reduction in the global server estate.</p>
+<p><strong>PhD Researcher, Data Science</strong>, University of York with AstraZeneca · <em>Sep 2020 – Nov 2024</em><br>
+Built convolutional neural networks and unsupervised models in TensorFlow to classify protein crystallisation images. Deployed an R tool that the crystallography team uses to classify over 1 million images a year.</p>
+<p><strong>Football Analyst</strong>, Opta Perform · <em>Aug 2019 – Mar 2020</em><br>
+Logged and verified live football data feeds for media and betting clients.</p>
+<p>Also an A-Level Mathematics tutor (2021–22, 2025).</p>
+</section>
+<section id="publication" class="level2">
+<h2 class="anchored" data-anchor-id="publication">Publication</h2>
+<p>Milne, J. et al.&nbsp;(2023). <a href="https://doi.org/10.1371/journal.pone.0282562">Not getting in too deep: A practical deep learning approach to routine crystallisation image classification</a>. <em>PLOS ONE</em> 18(3): e0282562.</p>
+</section>
+<section id="education" class="level2">
+<h2 class="anchored" data-anchor-id="education">Education</h2>
+<p><strong>BSc Mathematics, First Class</strong>, University of York · <em>2017 – 2020</em><br>
+Including Statistical Data Science in R, Mathematical Finance, Statistical Pattern Recognition and Cryptography.</p>
+<p><strong>Data science training programme</strong>, Digital Futures · <em>2025</em><br>
+Twelve weeks on Python data pipelines, feature engineering and classical machine learning.</p>
+</section>
+<section id="skills" class="level2">
+<h2 class="anchored" data-anchor-id="skills">Skills</h2>
+<ul>
+<li><strong>Languages:</strong> Python (pandas, NumPy, TensorFlow, Keras), R, SQL, LaTeX</li>
+<li><strong>Machine learning:</strong> CNNs, clustering, dimensionality reduction (UMAP, PCA, t-SNE), tree ensembles (XGBoost, random forests), feature engineering, hypothesis testing</li>
+<li><strong>Data and tools:</strong> PostgreSQL, Azure, Microsoft Fabric, Power BI, CI/CD, Git</li>
+</ul>
+</section>
+<section id="outside-work" class="level2">
+<h2 class="anchored" data-anchor-id="outside-work">Outside work</h2>
+<p>Choral singing (Grade 8 with Distinction; performances at the Royal Albert Hall, St Paul’s Cathedral and the World Choir Games), county badminton, and road running.</p>
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
