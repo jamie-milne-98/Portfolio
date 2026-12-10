@@ -28,7 +28,7 @@ Milne, J. et al. (2023). [Not getting in too deep: A practical deep learning app
 ## Education
 
 **BSc Mathematics, First Class**, University of York · *2017 – 2020*\
-Including Statistical Data Science in R, Mathematical Finance, Statistical Pattern Recognition and Cryptography.
+Including Statistical Data Science in R, Mathematical Finance, Statistical Pattern Recognition and Cryptography. Dissertation on Gröbner bases and their use in integer programming.
 
 **Data science training programme**, Digital Futures · *2025*\
 Twelve weeks on Python data pipelines, feature engineering and classical machine learning.
