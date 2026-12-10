@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Jamie Milne"
+  description: "Data science and quantitative research projects."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/jamie-milne-98
+        aria-label: GitHub
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    html-math-method: katex

@@ -1,0 +1,37 @@
+---
+# Copy this folder to start a new project page; the folder name becomes the URL.
+title: "Personal fitness analytics"
+# The card text: the question, then the headline result.
+description: "TODO: the question this answers. TODO: the headline result, with a number."
+date: 2026-12-01
+categories: [Python, SQLite, data pipelines]
+# The chart shown on the card and at the top of the page (copy the PNG into this folder).
+# image: chart.png
+# Hidden from the site until set to false.
+draft: true
+---
+
+[Code on GitHub](https://github.com/jamie-milne-98/TODO-repo-name){.btn .btn-outline-primary}
+[Live app](https://TODO){.btn .btn-outline-secondary}
+
+<!-- ![Caption that states what the chart shows.](chart.png) -->
+
+## Question
+
+TODO: one or two sentences.
+
+## Data
+
+Activity, sleep and recovery data from COROS and Strava, strength training from Hevy and nutrition from MacroFactor, pulled into a SQLite database by a Python pipeline that GitHub Actions runs on a schedule.
+
+## Method
+
+TODO
+
+## Results
+
+TODO: the headline number first, then the chart.
+
+## Limitations
+
+TODO: what this can't tell you, and what you'd do next.

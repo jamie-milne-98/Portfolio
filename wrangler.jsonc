@@ -1,0 +1,10 @@
+{
+  // Must match the Worker's name in the Cloudflare dashboard.
+  "name": "portfolio",
+  "compatibility_date": "2026-12-10",
+  // Static files only: no Worker script. _site/ is rendered locally and committed.
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page"
+  }
+}

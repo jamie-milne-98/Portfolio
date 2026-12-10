@@ -1,0 +1,4 @@
+/.quarto/
+# _site/ is committed on purpose: Cloudflare serves it as-is, with no build step.
+
+**/*.quarto_ipynb

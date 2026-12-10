@@ -1,0 +1,23 @@
+---
+title: "About"
+toc: false
+about:
+  template: trestles
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/jamie-milne-98
+    # Add LinkedIn and a CV PDF when ready, e.g.:
+    # - icon: linkedin
+    #   text: LinkedIn
+    #   href: https://www.linkedin.com/in/your-handle
+    # - icon: file-earmark-pdf
+    #   text: CV
+    #   href: cv.pdf
+---
+
+I'm looking for data science and quantitative analyst roles.
+
+This site collects my projects. Each one has its own GitHub repository with the code and data pipeline, plus a short write-up here covering the method, the results and their limits.
+
+<!-- Add a few lines on your background: degree, training, what you're interested in. -->
