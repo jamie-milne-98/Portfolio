@@ -1,6 +1,6 @@
 {
   // Must match the Worker's name in the Cloudflare dashboard.
-  "name": "jamie-portfolio",
+  "name": "jmilne-portfolio",
   "compatibility_date": "2026-12-10",
   // Static files only: no Worker script. _site/ is rendered locally and committed.
   "assets": {
